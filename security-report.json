@@ -1,0 +1,16 @@
+{
+  "total": 1,
+  "critical": 0,
+  "high": 0,
+  "medium": 0,
+  "low": 1,
+  "containers": [
+    {
+      "id": "d76bc03b25c2",
+      "risks": [
+        "HIGH: Container running as root"
+      ],
+      "score": 2
+    }
+  ]
+}
